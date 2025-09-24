@@ -1,0 +1,6 @@
+MÉTRICAS DE PERFORMANCE
+Total de eventos: 1000
+Archivos creados con exito: 0
+Tiempo promedio entre eventos: 0.002 segundos
+Tiempo de simulación: 2 segundos
+Tiempo de duracion de la simulacion: 0 segundos
