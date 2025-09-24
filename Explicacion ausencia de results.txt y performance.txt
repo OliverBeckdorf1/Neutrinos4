@@ -1,0 +1,1 @@
+revisando como optimizar más el codigo hice mal un comando y lo borré sin querer, intenté recrearlo de nuevo en 1 hora pero no quedó y por eso no aparecen ni los resultados ni la performance, pero si hice el codigo de la simulacion
